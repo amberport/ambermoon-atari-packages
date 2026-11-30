@@ -23,10 +23,10 @@ Source code, documentation and how to build it yourself: [amberport/ambermoon-at
 
    | your game files | package |
    |---|---|
-   | 1.01 German (Thalion's disks) | `ambermoon-atari-0.9.5.1-for-1.01-de.zip` |
-   | 1.07 English (Thalion's disks) | `ambermoon-atari-0.9.5.1-for-1.07-en.zip` |
-   | 1.21 German (Pyrdacor) | `ambermoon-atari-0.9.5.1-for-1.21-de.zip` |
-   | 1.21 English (Pyrdacor) | `ambermoon-atari-0.9.5.1-for-1.21-en.zip` |
+   | 1.01 German (Thalion's disks) | `ambermoon-atari-0.9.6-for-1.01-de.zip` |
+   | 1.07 English (Thalion's disks) | `ambermoon-atari-0.9.6-for-1.07-en.zip` |
+   | 1.21 German (Pyrdacor) | `ambermoon-atari-0.9.6-for-1.21-de.zip` |
+   | 1.21 English (Pyrdacor) | `ambermoon-atari-0.9.6-for-1.21-en.zip` |
 
 2. **Install [Python 3](https://www.python.org)** on your PC, if it is not there yet.
 
@@ -40,7 +40,7 @@ Source code, documentation and how to build it yourself: [amberport/ambermoon-at
 
 4. **Copy the folder `ATARI`** to the Atari's hard disk.
 
-5. **Start `ATARI\AMBER.TOS`.** The same folder runs on the Falcon and on the ST, and a saved game from one continues on the other.
+5. **Start `ATARI\AMBER.TOS`.** The same folder runs on the Falcon and on the ST, and a saved game from one continues on the other. To choose the settings first, start `ATARI\AMBERCFG.PRG` instead.
 
 Each package fits **exactly one version** of the game files. With another version the game says so at the start and ends after a key.
 
@@ -58,7 +58,9 @@ The Falcon plays the game's own music. The ST plays **Big Alec's YM version**, w
 python3 install.py --ym Ambermoon.sndh
 ```
 
-Settings, such as `MUSIC=YM` on the Falcon, are in `ATARI\AMBFILES\AMBER.INF`.
+## Settings
+
+`ATARI\AMBERCFG.PRG` shows the settings for the machine it runs on, such as `MUSIC=YM` on the Falcon. **Start** saves them to `ATARI\AMBFILES\AMBER.INF` and starts the game, **Quit** ends without saving. The file can also be edited by hand.
 
 ## Updating to a new release
 
