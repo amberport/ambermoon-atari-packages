@@ -1,6 +1,6 @@
 # Ambermoon for Atari: prebuilt binaries
 
-> Thalion's Amiga role-playing game *Ambermoon* (1993) on the Atari Falcon030 and ST/STE.
+> Thalion's Amiga role-playing game *Ambermoon* (1993) on the Atari Falcon030, TT030 and ST/STE.
 
 *An unofficial fan project. It is not affiliated with Thalion or with the current rights holders.*
 
@@ -23,10 +23,12 @@ Source code, documentation and how to build it yourself: [amberport/ambermoon-at
 
    | your game files | package |
    |---|---|
-   | 1.01 German (Thalion's disks) | `ambermoon-atari-0.9.6-for-1.01-de.zip` |
-   | 1.07 English (Thalion's disks) | `ambermoon-atari-0.9.6-for-1.07-en.zip` |
-   | 1.21 German (Pyrdacor) | `ambermoon-atari-0.9.6-for-1.21-de.zip` |
-   | 1.21 English (Pyrdacor) | `ambermoon-atari-0.9.6-for-1.21-en.zip` |
+   | 1.01 German (Thalion's disks) | `ambermoon-atari-0.9.7-for-1.01-de.zip` |
+   | 1.07 English (Thalion's disks) | `ambermoon-atari-0.9.7-for-1.07-en.zip` |
+   | 1.21 German (Pyrdacor) | `ambermoon-atari-0.9.7-for-1.21-de.zip` |
+   | 1.21 English (Pyrdacor) | `ambermoon-atari-0.9.7-for-1.21-en.zip` |
+   | 1.22 German (Pyrdacor) | `ambermoon-atari-0.9.7-for-1.22-de.zip` |
+   | 1.22 English (Pyrdacor) | `ambermoon-atari-0.9.7-for-1.22-en.zip` |
 
 2. **Install [Python 3](https://www.python.org)** on your PC, if it is not there yet.
 
@@ -40,19 +42,20 @@ Source code, documentation and how to build it yourself: [amberport/ambermoon-at
 
 4. **Copy the folder `ATARI`** to the Atari's hard disk.
 
-5. **Start `ATARI\AMBER.TOS`.** The same folder runs on the Falcon and on the ST, and a saved game from one continues on the other. To choose the settings first, start `ATARI\AMBERCFG.PRG` instead.
+5. **Start `ATARI\AMBER.TOS`.** The same folder runs on the Falcon, the TT and the ST, and a saved game from one continues on the other. To choose the settings first, start `ATARI\AMBERCFG.PRG` instead.
 
-Each package fits **exactly one version** of the game files. With another version the game says so at the start and ends after a key.
+Each package fits **exactly one version** of the game files. With another version the game says so at the start and ends after a key. Pyrdacor's 1.21 (08-10-2026) and 1.22 (13-10-2026) are different versions; `install.py` names the one it finds.
 
 ## What you need
 
 - An **Atari Falcon030**, or an **Atari ST/STE with 4 MB** (target: 8 MHz), and a hard disk.
+- New and tried in an emulator only so far: an **Atari TT030** runs the game with the Falcon's picture and the YM music; its intros and ending are still silent.
 - A **PC with Python 3** (Linux, macOS or Windows) for the installation.
-- **The game files** of one of the versions above. Owners of 1.20 German or 1.21 French: there is no package for them yet. Get 1.21 German or English from [Pyrdacor](https://github.com/Pyrdacor/Ambermoon), or build the port yourself.
+- **The game files** of one of the versions above. Owners of 1.20 German or 1.21 French: there is no package for them yet. Get 1.22 German or English from [Pyrdacor](https://github.com/Pyrdacor/Ambermoon), or build the port yourself.
 
 ## Music
 
-The Falcon plays the game's own music. The ST plays **Big Alec's YM version**, which is not in the package either; without it the ST stays silent. Download the file of the entry [Big Alec: Ambermoon](https://sndh.atari.org/?ID=5364) (`ambermon.snd` or `Ambermoon.sndh`) and put it beside `install.py` before you run the tool. It can also come later:
+The Falcon plays the game's own music. The ST and the TT play **Big Alec's YM version**, which is not in the package either; without it they stay silent. Download the file of the entry [Big Alec: Ambermoon](https://sndh.atari.org/?ID=5364) (`ambermon.snd` or `Ambermoon.sndh`) and put it beside `install.py` before you run the tool. It can also come later:
 
 ```text
 python3 install.py --ym Ambermoon.sndh
@@ -83,7 +86,7 @@ Open an issue in the [source repository](https://github.com/amberport/ambermoon-
 
 ## Whose work this is
 
-These programs are not only my work. They contain Thalion's code, assembled from Thalion's source, and parts of Thalion's Amiga programs, including graphics; the versions 1.21 also carry Pyrdacor's work on them. I offer them so that people who cannot build the port themselves can play it on their Ataris.
+These programs are not only my work. They contain Thalion's code, assembled from Thalion's source, and parts of Thalion's Amiga programs, including graphics; the versions 1.21 and 1.22 also carry Pyrdacor's work on them. I offer them so that people who cannot build the port themselves can play it on their Ataris.
 
 It is unknown who holds the rights to the games published by Thalion Software. If you can make a credible claim to these rights and do not want these programs offered, open an issue and I will take them down.
 
