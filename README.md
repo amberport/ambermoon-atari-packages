@@ -29,6 +29,7 @@ Source code, documentation and how to build it yourself: [amberport/ambermoon-at
    | 1.21 English (Pyrdacor) | `ambermoon-atari-0.9.7-for-1.21-en.zip` |
    | 1.22 German (Pyrdacor) | `ambermoon-atari-0.9.7-for-1.22-de.zip` |
    | 1.22 English (Pyrdacor) | `ambermoon-atari-0.9.7-for-1.22-en.zip` |
+   | 1.22 French (Pyrdacor) | `ambermoon-atari-0.9.7-for-1.22-fr.zip` |
 
 2. **Install [Python 3](https://www.python.org)** on your PC, if it is not there yet.
 
@@ -51,7 +52,7 @@ Each package fits **exactly one version** of the game files. With another versio
 - An **Atari Falcon030**, or an **Atari ST/STE with 4 MB** (target: 8 MHz), and a hard disk.
 - New and tried in an emulator only so far: an **Atari TT030** runs the game with the Falcon's picture and the YM music; its intros and ending are still silent.
 - A **PC with Python 3** (Linux, macOS or Windows) for the installation.
-- **The game files** of one of the versions above. Owners of 1.20 German or 1.21 French: there is no package for them yet. Get 1.22 German or English from [Pyrdacor](https://github.com/Pyrdacor/Ambermoon), or build the port yourself.
+- **The game files** of one of the versions above. Owners of 1.20 German or 1.21 French: there is no package for them yet. Get 1.22 German, English or French from [Pyrdacor](https://github.com/Pyrdacor/Ambermoon), or build the port yourself.
 
 ## Music
 
