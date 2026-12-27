@@ -2,7 +2,7 @@
 
 > Thalion's Amiga role-playing game *Ambermoon* (1993) on the Atari Falcon030, TT030 and ST/STE.
 
-*An unofficial fan project. It is not affiliated with Thalion or with the current rights holders.*
+*An unofficial fan project by Palanor. It is not affiliated with Thalion or with the current rights holders.*
 
 <p align="center">
   <a href="https://github.com/amberport/ambermoon-atari/blob/main/docs/screenshots/falcon-fantasy.png"><img src="https://raw.githubusercontent.com/amberport/ambermoon-atari/main/docs/screenshots/falcon-fantasy.png" width="32%" align="top" alt="Falcon030: the fantasy intro"></a>
